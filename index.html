@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>대한민국 축구 | KFA · Korean Football</title>
+  <link rel="icon" href="https://www.kfa.or.kr/images/sns_logo_new.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header" id="header">
+      <div class="contentWrap">
+        <div class="header1">
+          <div class="header-left">
+            <a href="https://www.kfa.or.kr" target="_blank" rel="noopener noreferrer" class="header-kfa-link">KFA.or.kr</a>
+          </div>
+          <h1 class="site-logo">
+            <a href="#" class="logo">
+              <img src="https://www.kfa.or.kr/images/common/logo_main_left_top_126_60.png" alt="대한축구협회" class="logo-img" width="126" height="60" />
+            </a>
+          </h1>
+          <div class="header-right">
+            <a href="https://www.playkfa.com" target="_blank" rel="noopener noreferrer">PLAYKFA</a>
+            <a href="https://www.kfa.or.kr" target="_blank" rel="noopener noreferrer">대한축구협회</a>
+          </div>
+          <button class="nav-toggle" aria-label="메뉴 열기">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+        <nav class="header2">
+          <ul class="nav-links gnbUl">
+            <li><a href="#kfa-live" class="gnb-live">KFA Live</a></li>
+            <li><a href="#history">역사</a></li>
+            <li><a href="#national-team">국가대표</a></li>
+            <li><a href="#news">소식</a></li>
+            <li><a href="#k-league">K리그</a></li>
+            <li><a href="#legends">레전드</a></li>
+            <li><a href="#worldcup">월드컵</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" id="container">
+      <!-- KFA 메인 배너 -->
+      <section class="main1 hero" aria-label="메인 비주얼">
+        <div class="slideWrap">
+          <div class="slideCont">
+            <ul class="slideUl" id="hero-slides">
+              <li class="active">
+                <div class="slide-inner" style="background-image: url('images/taegeuk-warriors.png')">
+                  <div class="slideTxt">
+                    <p class="slide-caption">태극전사 <strong>대한민국 축구 국가대표팀</strong></p>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="slide-inner" style="background-image: url('https://img.kfa.or.kr/bbs/navertv/navertv_11301/_1782204457_114761670.jpg')">
+                  <div class="slideTxt">
+                    <p class="slide-caption">2026 FIFA 북중미 월드컵 <strong>대표팀 여정</strong></p>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="slide-inner" style="background-image: url('https://img.kfa.or.kr/main_banner/178040226175761.jpg')">
+                  <div class="slideTxt">
+                    <p class="slide-caption">The Dream Begins Now <strong>대한축구협회</strong></p>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="slide-inner" style="background-image: url('https://img.kfa.or.kr/main_banner/172602849069940.jpg')">
+                  <div class="slideTxt">
+                    <p class="slide-caption">PLAY KFA <strong>대한민국 축구의 미래</strong></p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="slideBottom">
+            <div class="bottomWrap">
+              <ul class="indicatorUl" id="hero-indicators"></ul>
+              <button type="button" class="slide-ctrl stop" id="hero-stop" aria-label="슬라이드 멈춤">■</button>
+            </div>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">12</span>
+            <span class="stat-label">월드컵 출전</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">2002 4강</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">1983</span>
+            <span class="stat-label">K리그 창설</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- KFA Live (대한축구협회 메인 스타일) -->
+      <section class="kfa-live" id="kfa-live">
+        <div class="contentWrap">
+          <h2 class="kfa-live-heading">KFA Live</h2>
+          <div class="kfa-live-grid">
+            <div class="kfa-panel match-results-panel">
+              <h3 class="panel-title">Match Results</h3>
+              <ul class="match-result-list">
+                <li class="match-result-item">
+                  <p class="match-comp">2026 FIFA 북중미 월드컵</p>
+                  <p class="match-venue">멕시코 몬테레이 스타디움</p>
+                  <div class="match-score">
+                    <span><img src="https://img.kfa.or.kr/nation_flag/61_nation_korea@2x.png" alt="" width="24" height="16" /> 대한민국 <strong>0</strong></span>
+                    <span><img src="https://img.kfa.or.kr/nation_flag/72_nation_southafrica@1x.png" alt="" width="24" height="16" /> 남아공 <strong>1</strong></span>
+                  </div>
+                  <time>06-24 수요일</time>
+                </li>
+                <li class="match-result-item">
+                  <p class="match-comp">2026 FIFA 북중미 월드컵</p>
+                  <p class="match-venue">멕시코 과달라하라 스타디움</p>
+                  <div class="match-score">
+                    <span><img src="https://img.kfa.or.kr/nation_flag/61_nation_korea@2x.png" alt="" width="24" height="16" /> 대한민국 <strong>0</strong></span>
+                    <span><img src="https://img.kfa.or.kr/nation_flag/14_nation_mexico@1x.png" alt="" width="24" height="16" /> 멕시코 <strong>1</strong></span>
+                  </div>
+                  <time>06-18 목요일</time>
+                </li>
+                <li class="match-result-item win">
+                  <p class="match-comp">2026 FIFA 북중미 월드컵</p>
+                  <p class="match-venue">멕시코 과달라하라 스타디움</p>
+                  <div class="match-score">
+                    <span><img src="https://img.kfa.or.kr/nation_flag/61_nation_korea@2x.png" alt="" width="24" height="16" /> 대한민국 <strong>2</strong></span>
+                    <span><img src="https://img.kfa.or.kr/nation_flag/45_nation_czechrepublic@1x.png" alt="" width="24" height="16" /> 체코 <strong>1</strong></span>
+                  </div>
+                  <time>06-11 목요일</time>
+                </li>
+              </ul>
+              <a href="#worldcup" class="panel-more">더보기</a>
+            </div>
+            <div class="kfa-panel news-live-panel">
+              <h3 class="panel-title">News &amp; TV</h3>
+              <div class="news-preview" id="news-preview">
+                <p class="news-loading">소식 불러오는 중…</p>
+              </div>
+            </div>
+            <div class="kfa-panel next-match-panel">
+              <h3 class="panel-title">Next Match</h3>
+              <div class="next-match-card">
+                <p class="match-comp">2027 AFC U-20 아시안컵 예선 1차전</p>
+                <p class="match-venue">키르기스스탄, 비슈케크</p>
+                <p class="next-date"><strong>08-31</strong> 월요일 PM 4:00</p>
+                <div class="match-score next">
+                  <span><img src="https://img.kfa.or.kr/nation_flag/61_nation_korea@2x.png" alt="" width="28" height="18" /> 대한민국</span>
+                  <span class="vs">VS</span>
+                  <span><img src="https://img.kfa.or.kr/nation_flag/82_nation_lebanon@1x.png" alt="" width="28" height="18" /> 레바논</span>
+                </div>
+              </div>
+              <ul class="quick-links">
+                <li><a href="https://www.kfa.or.kr" target="_blank" rel="noopener noreferrer" class="btn bp">KFA 공식 사이트</a></li>
+                <li><a href="#national-team" class="btn bb">국가대표팀</a></li>
+                <li><a href="https://www.playkfa.com" target="_blank" rel="noopener noreferrer" class="btn bt">PLAYKFA</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="history" class="section main-section">
+        <div class="contentWrap">
+          <div class="section-header">
+            <h2>HISTORY</h2>
+            <p>1882년부터 현재까지, 한국 축구가 걸어온 길</p>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">1882</div>
+              <div class="timeline-card">
+                <h3>축구 전래</h3>
+                <p>영국 선교사 홈페어(H. G. Appenzeller)가 배재학당에서 축구를 처음 소개했습니다. 이것이 한국 축구의 시작입니다.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">1933</div>
+              <div class="timeline-card">
+                <h3>조선축구협회 창립</h3>
+                <p>1933년 9월 19일, 조선축구협회가 설립되어 체계적인 축구 발전의 기틀이 마련되었습니다.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">1954</div>
+              <div class="timeline-card">
+                <h3>첫 월드컵 출전</h3>
+                <p>1954년 스위스 월드컵, 대한민국이 아시아 최초로 FIFA 월드컵 본선에 진출했습니다.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">1983</div>
+              <div class="timeline-card">
+                <h3>K리그 창설</h3>
+                <p>1983년 프로축구리그(K리그)가 출범하며 한국 축구의 프로화 시대가 열렸습니다.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2002</div>
+              <div class="timeline-card">
+                <h3>월드컵 4강 신화</h3>
+                <p>2002 한·일 월드컵, 홈에서 4강에 진출하며 전 세계를 놀라게 했습니다. '붉은 악마' 열풍이 전국을 뒤덮었습니다.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2022</div>
+              <div class="timeline-card">
+                <h3>카타르 월드컵 16강</h3>
+                <p>2022 카타르 월드컵에서 16강에 진출하며 4회 연속 본선 16강 진출이라는 기록을 세웠습니다.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2026</div>
+              <div class="timeline-card">
+                <h3>2026 북중미 월드컵</h3>
+                <p>미국·멕시코·캐나다에서 열린 48개국 확대 대회에 12회째 본선 출전. A조에서 체코를 2-1로 이겼으나 멕시코·남아공에 연패하며 조 3위, 16강 진출에 실패했습니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="national-team" class="section section-dark">
+        <div class="contentWrap">
+          <div class="section-header">
+            <h2>NATIONAL TEAM</h2>
+            <p>태극전사 — 아시아를 대표하는 강호</p>
+          </div>
+          <div class="team-grid">
+            <div class="team-card team-main">
+              <img src="images/taegeuk-warriors.png" alt="태극전사 — 대한민국 축구 국가대표팀" class="team-photo" />
+              <div class="team-main-body">
+                <h3>태극전사</h3>
+                <p class="team-nickname">The Taegeuk Warriors</p>
+                <ul class="team-info">
+                  <li><strong>소속:</strong> 아시아축구연맹(AFC)</li>
+                  <li><strong>별칭:</strong> 붉은 악마 (Red Devils)</li>
+                  <li><strong>홈구장:</strong> 서울월드컵경기장</li>
+                  <li><strong>감독:</strong> 공석 (2026.07 현재)</li>
+                  <li><strong>최고 성적:</strong> 월드컵 4강 (2002)</li>
+                  <li><strong>아시안컵:</strong> 2회 우승 (1956, 1960)</li>
+                </ul>
+              </div>
+            </div>
+            <div class="team-card">
+              <div class="card-icon">🏆</div>
+              <h3>아시안컵 2회 우승</h3>
+              <p>1956년, 1960년 연속 우승으로 아시아 축구 강국으로 자리매김했습니다.</p>
+            </div>
+            <div class="team-card">
+              <div class="card-icon">🌍</div>
+              <h3>월드컵 12회 출전</h3>
+              <p>1954년부터 2026년까지 총 12회 월드컵 본선에 진출한 아시아 최다 출전국입니다.</p>
+            </div>
+            <div class="team-card">
+              <div class="card-icon">🔥</div>
+              <h3>붉은 악마 서포터즈</h3>
+              <p>세계에서 가장 열정적인 축구 팬 그룹 중 하나로, 2002 월드컵 때 전 세계적 화제가 되었습니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="news" class="section main-section">
+        <div class="contentWrap">
+          <div class="section-header row-header">
+            <div>
+              <h2>NEWS</h2>
+              <p>대한민국 축구 국가대표팀 최근 이슈와 주요 보도</p>
+            </div>
+            <p class="news-updated" id="news-updated">소식 불러오는 중…</p>
+          </div>
+          <div class="news-grid" id="news-grid"></div>
+        </div>
+      </section>
+
+      <section id="k-league" class="section section-gray">
+        <div class="contentWrap">
+          <div class="section-header row-header">
+            <div>
+              <h2>K LEAGUE</h2>
+              <p>1983년부터 이어온 한국 프로축구의 역사</p>
+            </div>
+            <p class="standings-meta" id="standings-updated">순위표 불러오는 중…</p>
+          </div>
+          <div class="k-league-tabs">
+            <button class="tab active" data-tab="k1">K리그1</button>
+            <button class="tab" data-tab="k2">K리그2</button>
+            <a href="https://www.kleague.com/record/team.do" target="_blank" rel="noopener noreferrer" class="standings-source">공식 기록 →</a>
+          </div>
+          <div class="tab-content active" id="k1">
+            <div class="standings-wrapper" id="k1-standings"></div>
+          </div>
+          <div class="tab-content" id="k2">
+            <div class="standings-wrapper" id="k2-standings"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="legends" class="section section-dark">
+        <div class="contentWrap">
+          <div class="section-header">
+            <h2>LEGENDS</h2>
+            <p>한국 축구를 빛낸 위대한 선수들</p>
+          </div>
+          <div class="legends-grid">
+            <article class="legend-card">
+              <div class="legend-number">7</div>
+              <h3>박지성</h3>
+              <p class="legend-position">미드필더</p>
+              <p>맨체스터 유나이티드에서 활약한 아시아 선수의 상징. 2002 월드컵 4강의 주역.</p>
+            </article>
+            <article class="legend-card">
+              <div class="legend-number">9</div>
+              <h3>차범근</h3>
+              <p class="legend-position">스트라이커</p>
+              <p>독일 분데스리가에서 98골을 기록한 '아시아의 별'. 한국 축구의 해외파 선구자.</p>
+            </article>
+            <article class="legend-card">
+              <div class="legend-number">10</div>
+              <h3>손흥민</h3>
+              <p class="legend-position">공격수</p>
+              <p>토트넘에서 프리미어리그 득점왕을 차지한 아시아 최고의 스타. 2022 Puskás상 수상.</p>
+            </article>
+            <article class="legend-card">
+              <div class="legend-number">19</div>
+              <h3>안정환</h3>
+              <p class="legend-position">공격수</p>
+              <p>2002 월드컵 이탈리아전 '골든 골'의 주인공. 한국 월드컵 역사의 상징적 순간.</p>
+            </article>
+            <article class="legend-card">
+              <div class="legend-number">4</div>
+              <h3>홍명보</h3>
+              <p class="legend-position">수비수</p>
+              <p>2002 월드컵 4강의 수비 핵심. 2014·2026 월드컵을 이끈 전 국가대표팀 감독.</p>
+            </article>
+            <article class="legend-card">
+              <div class="legend-number">1</div>
+              <h3>이운재</h3>
+              <p class="legend-position">골키퍼</p>
+              <p>2002 월드컵 4강의 수문장. 아시아 최고의 골키퍼로 평가받습니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="worldcup" class="section section-accent">
+        <div class="contentWrap">
+          <div class="section-header">
+            <h2>WORLD CUP</h2>
+            <p>대한민국 월드컵 본선 출전 기록</p>
+          </div>
+          <div class="wc-table-wrapper">
+            <table class="wc-table">
+              <thead>
+                <tr>
+                  <th>대회</th>
+                  <th>개최국</th>
+                  <th>성적</th>
+                  <th>비고</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1954 스위스</td>
+                  <td>🇨🇭 스위스</td>
+                  <td>1라운드</td>
+                  <td>아시아 최초 출전</td>
+                </tr>
+                <tr>
+                  <td>1986 멕시코</td>
+                  <td>🇲🇽 멕시코</td>
+                  <td>1라운드</td>
+                  <td>32년 만의 재출전</td>
+                </tr>
+                <tr>
+                  <td>1990 이탈리아</td>
+                  <td>🇮🇹 이탈리아</td>
+                  <td>1라운드</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>1994 미국</td>
+                  <td>🇺🇸 미국</td>
+                  <td>1라운드</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>1998 프랑스</td>
+                  <td>🇫🇷 프랑스</td>
+                  <td>1라운드</td>
+                  <td></td>
+                </tr>
+                <tr class="highlight-row">
+                  <td>2002 한·일</td>
+                  <td>🇰🇷🇯🇵 한·일</td>
+                  <td><strong>4강 🏆</strong></td>
+                  <td>역대 최고 성적</td>
+                </tr>
+                <tr>
+                  <td>2006 독일</td>
+                  <td>🇩🇪 독일</td>
+                  <td>16강</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>2010 남아공</td>
+                  <td>🇿🇦 남아공</td>
+                  <td>16강</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>2014 브라질</td>
+                  <td>🇧🇷 브라질</td>
+                  <td>1라운드</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>2018 러시아</td>
+                  <td>🇷🇺 러시아</td>
+                  <td>1라운드</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>2022 카타르</td>
+                  <td>🇶🇦 카타르</td>
+                  <td>16강</td>
+                  <td>4회 연속 16강</td>
+                </tr>
+                <tr class="recent-row">
+                  <td>2026 북중미</td>
+                  <td>🇺🇸🇲🇽🇨🇦 미·멕·캐</td>
+                  <td>1라운드</td>
+                  <td>조 3위 · 16강 탈락</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="wc-2026-detail">
+            <h3>2026 FIFA 월드컵 — A조 경기 결과</h3>
+            <p class="wc-2026-summary">48개국 확대 대회 · 1승 2패 (3점) · 2득 3실 · 조 3위</p>
+            <ul class="wc-match-list">
+              <li class="wc-match win">
+                <span class="wc-match-date">6/11</span>
+                <span class="wc-match-teams">🇰🇷 대한민국 <strong>2 : 1</strong> 🇨🇿 체코</span>
+                <span class="wc-match-note">개막전 역전승</span>
+              </li>
+              <li class="wc-match loss">
+                <span class="wc-match-date">6/18</span>
+                <span class="wc-match-teams">🇲🇽 멕시코 <strong>1 : 0</strong> 🇰🇷 대한민국</span>
+                <span class="wc-match-note">Guadalajara</span>
+              </li>
+              <li class="wc-match loss">
+                <span class="wc-match-date">6/24</span>
+                <span class="wc-match-teams">🇿🇦 남아공 <strong>1 : 0</strong> 🇰🇷 대한민국</span>
+                <span class="wc-match-note">16강 진출 결정전 패배</span>
+              </li>
+            </ul>
+            <p class="wc-2026-footnote">
+              A조 1위 멕시코, 2위 남아공이 16강에 진출했습니다. 대한민국은 3위 팀 중 4위로 최종 탈락했습니다.
+              <a href="https://en.yna.co.kr/view/AEN20260625005651315" target="_blank" rel="noopener noreferrer">연합뉴스 보도</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="contentWrap">
+        <section class="footer1">
+          <div class="footer-links">
+            <a href="#history">역사</a>
+            <a href="#national-team">대표팀</a>
+            <a href="#news">소식</a>
+            <a href="#k-league">K리그</a>
+            <a href="#legends">레전드</a>
+            <a href="#worldcup">월드컵</a>
+          </div>
+        </section>
+        <section class="footer2">
+          <img src="https://www.kfa.or.kr/images/common/bottom_logo_new.png" alt="KFA" class="footer-logo" width="120" height="40" />
+          <p class="footer-brand">대한민국 축구 · Korean Football</p>
+          <p>대한축구협회(<a href="https://www.kfa.or.kr" target="_blank" rel="noopener noreferrer">kfa.or.kr</a>) 공식 자료를 참고한 비영리 정보 페이지입니다.</p>
+          <p class="footer-copy">&copy; 2026 Korean Football. All rights reserved.</p>
+        </section>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
